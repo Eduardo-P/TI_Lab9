@@ -1,0 +1,1157 @@
+[
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Medicina General atiende con Dr. Carlos Vega los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Medicina General",
+    "medico": "Dr. Carlos Vega",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Pediatria atiende con Dra. Lucia Fernandez los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Pediatria",
+    "medico": "Dra. Lucia Fernandez",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Cardiologia atiende con Dr. Jorge Salazar los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Cardiologia",
+    "medico": "Dr. Jorge Salazar",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Ginecologia atiende con Dra. Marisol Torres los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Ginecologia",
+    "medico": "Dra. Marisol Torres",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Traumatologia atiende con Dr. Andres Quispe los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Traumatologia",
+    "medico": "Dr. Andres Quispe",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Dermatologia atiende con Dra. Paola Rojas los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Dermatologia",
+    "medico": "Dra. Paola Rojas",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Medicina General atiende con Dr. Carlos Vega los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Medicina General",
+    "medico": "Dr. Carlos Vega",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Pediatria atiende con Dra. Lucia Fernandez los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Pediatria",
+    "medico": "Dra. Lucia Fernandez",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Cardiologia atiende con Dr. Jorge Salazar los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Cardiologia",
+    "medico": "Dr. Jorge Salazar",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Ginecologia atiende con Dra. Marisol Torres los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Ginecologia",
+    "medico": "Dra. Marisol Torres",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Traumatologia atiende con Dr. Andres Quispe los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Traumatologia",
+    "medico": "Dr. Andres Quispe",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Dermatologia atiende con Dra. Paola Rojas los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Dermatologia",
+    "medico": "Dra. Paola Rojas",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Medicina General atiende con Dr. Carlos Vega los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Medicina General",
+    "medico": "Dr. Carlos Vega",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Pediatria atiende con Dra. Lucia Fernandez los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Pediatria",
+    "medico": "Dra. Lucia Fernandez",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Cardiologia atiende con Dr. Jorge Salazar los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Cardiologia",
+    "medico": "Dr. Jorge Salazar",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Ginecologia atiende con Dra. Marisol Torres los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Ginecologia",
+    "medico": "Dra. Marisol Torres",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Traumatologia atiende con Dr. Andres Quispe los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Traumatologia",
+    "medico": "Dr. Andres Quispe",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Dermatologia atiende con Dra. Paola Rojas los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Dermatologia",
+    "medico": "Dra. Paola Rojas",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Medicina General atiende con Dr. Carlos Vega los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Medicina General",
+    "medico": "Dr. Carlos Vega",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Pediatria atiende con Dra. Lucia Fernandez los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Pediatria",
+    "medico": "Dra. Lucia Fernandez",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Cardiologia atiende con Dr. Jorge Salazar los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Cardiologia",
+    "medico": "Dr. Jorge Salazar",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Ginecologia atiende con Dra. Marisol Torres los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Ginecologia",
+    "medico": "Dra. Marisol Torres",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Traumatologia atiende con Dr. Andres Quispe los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Traumatologia",
+    "medico": "Dr. Andres Quispe",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Dermatologia atiende con Dra. Paola Rojas los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Dermatologia",
+    "medico": "Dra. Paola Rojas",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Medicina General atiende con Dr. Carlos Vega los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Medicina General",
+    "medico": "Dr. Carlos Vega",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Pediatria atiende con Dra. Lucia Fernandez los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Pediatria",
+    "medico": "Dra. Lucia Fernandez",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Cardiologia atiende con Dr. Jorge Salazar los dias Martes y Jueves, en el horario de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Cardiologia",
+    "medico": "Dr. Jorge Salazar",
+    "dias": "Martes y Jueves",
+    "hora_inicio": "02:00 pm",
+    "hora_fin": "07:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Ginecologia atiende con Dra. Marisol Torres los dias Lunes a Sabado, en el horario de 03:00 pm a 08:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Ginecologia",
+    "medico": "Dra. Marisol Torres",
+    "dias": "Lunes a Sabado",
+    "hora_inicio": "03:00 pm",
+    "hora_fin": "08:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Traumatologia atiende con Dr. Andres Quispe los dias Lunes a Viernes, en el horario de 08:00 am a 01:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Traumatologia",
+    "medico": "Dr. Andres Quispe",
+    "dias": "Lunes a Viernes",
+    "hora_inicio": "08:00 am",
+    "hora_fin": "01:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Dermatologia atiende con Dra. Paola Rojas los dias Lunes, Miercoles y Viernes, en el horario de 09:00 am a 02:00 pm.",
+    "tipo": "horario_medico",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Dermatologia",
+    "medico": "Dra. Paola Rojas",
+    "dias": "Lunes, Miercoles y Viernes",
+    "hora_inicio": "09:00 am",
+    "hora_fin": "02:00 pm"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro Rimac Salud - Plan Oro cubre 100% de: Consulta ambulatoria, Laboratorio, Resonancia magnetica. Exclusiones: No cubre cirugias esteticas ni tratamientos experimentales.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Oro",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Resonancia magnetica"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "No cubre cirugias esteticas ni tratamientos experimentales"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro Rimac Salud - Plan Plata cubre 80% de: Consulta ambulatoria, Laboratorio basico. Exclusiones: No cubre resonancia magnetica ni especialidades de alto costo.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Plata",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio basico"
+    ],
+    "cobertura_porcentaje": 80,
+    "exclusiones": "No cubre resonancia magnetica ni especialidades de alto costo"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro Pacifico Seguros - Plan Familiar cubre 90% de: Consulta ambulatoria, Pediatria, Emergencias. Exclusiones: Copago de S/ 30 en emergencias.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "Pacifico Seguros",
+    "plan": "Plan Familiar",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Pediatria",
+      "Emergencias"
+    ],
+    "cobertura_porcentaje": 90,
+    "exclusiones": "Copago de S/ 30 en emergencias"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro Mapfre Salud - Plan Basico cubre 70% de: Consulta ambulatoria. Exclusiones: No cubre examenes de laboratorio ni imagenes.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "Mapfre Salud",
+    "plan": "Plan Basico",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria"
+    ],
+    "cobertura_porcentaje": 70,
+    "exclusiones": "No cubre examenes de laboratorio ni imagenes"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro La Positiva Seguros - Plan Integral cubre 100% de: Consulta ambulatoria, Laboratorio, Imagenes, Hospitalizacion. Exclusiones: Sujeto a periodo de carencia de 90 dias para hospitalizacion.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "La Positiva Seguros",
+    "plan": "Plan Integral",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Imagenes",
+      "Hospitalizacion"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Sujeto a periodo de carencia de 90 dias para hospitalizacion"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro SIS (Seguro Integral de Salud) - Plan Subsidiado cubre 100% de: Consulta ambulatoria basica, Medicina General. Exclusiones: Solo aplica en especialidades y sedes afiliadas al convenio SIS.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "SIS (Seguro Integral de Salud)",
+    "plan": "Plan Subsidiado",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria basica",
+      "Medicina General"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Solo aplica en especialidades y sedes afiliadas al convenio SIS"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), el seguro EPS Sanitas - Plan Corporativo cubre 95% de: Consulta ambulatoria, Laboratorio, Especialidades. Exclusiones: Requiere autorizacion previa para especialidades.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "aseguradora": "EPS Sanitas",
+    "plan": "Plan Corporativo",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Especialidades"
+    ],
+    "cobertura_porcentaje": 95,
+    "exclusiones": "Requiere autorizacion previa para especialidades"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro Rimac Salud - Plan Oro cubre 100% de: Consulta ambulatoria, Laboratorio, Resonancia magnetica. Exclusiones: No cubre cirugias esteticas ni tratamientos experimentales.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Oro",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Resonancia magnetica"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "No cubre cirugias esteticas ni tratamientos experimentales"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro Rimac Salud - Plan Plata cubre 80% de: Consulta ambulatoria, Laboratorio basico. Exclusiones: No cubre resonancia magnetica ni especialidades de alto costo.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Plata",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio basico"
+    ],
+    "cobertura_porcentaje": 80,
+    "exclusiones": "No cubre resonancia magnetica ni especialidades de alto costo"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro Pacifico Seguros - Plan Familiar cubre 90% de: Consulta ambulatoria, Pediatria, Emergencias. Exclusiones: Copago de S/ 30 en emergencias.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "Pacifico Seguros",
+    "plan": "Plan Familiar",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Pediatria",
+      "Emergencias"
+    ],
+    "cobertura_porcentaje": 90,
+    "exclusiones": "Copago de S/ 30 en emergencias"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro Mapfre Salud - Plan Basico cubre 70% de: Consulta ambulatoria. Exclusiones: No cubre examenes de laboratorio ni imagenes.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "Mapfre Salud",
+    "plan": "Plan Basico",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria"
+    ],
+    "cobertura_porcentaje": 70,
+    "exclusiones": "No cubre examenes de laboratorio ni imagenes"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro La Positiva Seguros - Plan Integral cubre 100% de: Consulta ambulatoria, Laboratorio, Imagenes, Hospitalizacion. Exclusiones: Sujeto a periodo de carencia de 90 dias para hospitalizacion.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "La Positiva Seguros",
+    "plan": "Plan Integral",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Imagenes",
+      "Hospitalizacion"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Sujeto a periodo de carencia de 90 dias para hospitalizacion"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro SIS (Seguro Integral de Salud) - Plan Subsidiado cubre 100% de: Consulta ambulatoria basica, Medicina General. Exclusiones: Solo aplica en especialidades y sedes afiliadas al convenio SIS.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "SIS (Seguro Integral de Salud)",
+    "plan": "Plan Subsidiado",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria basica",
+      "Medicina General"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Solo aplica en especialidades y sedes afiliadas al convenio SIS"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), el seguro EPS Sanitas - Plan Corporativo cubre 95% de: Consulta ambulatoria, Laboratorio, Especialidades. Exclusiones: Requiere autorizacion previa para especialidades.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "aseguradora": "EPS Sanitas",
+    "plan": "Plan Corporativo",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Especialidades"
+    ],
+    "cobertura_porcentaje": 95,
+    "exclusiones": "Requiere autorizacion previa para especialidades"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro Rimac Salud - Plan Oro cubre 100% de: Consulta ambulatoria, Laboratorio, Resonancia magnetica. Exclusiones: No cubre cirugias esteticas ni tratamientos experimentales.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Oro",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Resonancia magnetica"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "No cubre cirugias esteticas ni tratamientos experimentales"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro Rimac Salud - Plan Plata cubre 80% de: Consulta ambulatoria, Laboratorio basico. Exclusiones: No cubre resonancia magnetica ni especialidades de alto costo.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Plata",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio basico"
+    ],
+    "cobertura_porcentaje": 80,
+    "exclusiones": "No cubre resonancia magnetica ni especialidades de alto costo"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro Pacifico Seguros - Plan Familiar cubre 90% de: Consulta ambulatoria, Pediatria, Emergencias. Exclusiones: Copago de S/ 30 en emergencias.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "Pacifico Seguros",
+    "plan": "Plan Familiar",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Pediatria",
+      "Emergencias"
+    ],
+    "cobertura_porcentaje": 90,
+    "exclusiones": "Copago de S/ 30 en emergencias"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro Mapfre Salud - Plan Basico cubre 70% de: Consulta ambulatoria. Exclusiones: No cubre examenes de laboratorio ni imagenes.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "Mapfre Salud",
+    "plan": "Plan Basico",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria"
+    ],
+    "cobertura_porcentaje": 70,
+    "exclusiones": "No cubre examenes de laboratorio ni imagenes"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro La Positiva Seguros - Plan Integral cubre 100% de: Consulta ambulatoria, Laboratorio, Imagenes, Hospitalizacion. Exclusiones: Sujeto a periodo de carencia de 90 dias para hospitalizacion.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "La Positiva Seguros",
+    "plan": "Plan Integral",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Imagenes",
+      "Hospitalizacion"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Sujeto a periodo de carencia de 90 dias para hospitalizacion"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro SIS (Seguro Integral de Salud) - Plan Subsidiado cubre 100% de: Consulta ambulatoria basica, Medicina General. Exclusiones: Solo aplica en especialidades y sedes afiliadas al convenio SIS.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "SIS (Seguro Integral de Salud)",
+    "plan": "Plan Subsidiado",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria basica",
+      "Medicina General"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Solo aplica en especialidades y sedes afiliadas al convenio SIS"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), el seguro EPS Sanitas - Plan Corporativo cubre 95% de: Consulta ambulatoria, Laboratorio, Especialidades. Exclusiones: Requiere autorizacion previa para especialidades.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "aseguradora": "EPS Sanitas",
+    "plan": "Plan Corporativo",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Especialidades"
+    ],
+    "cobertura_porcentaje": 95,
+    "exclusiones": "Requiere autorizacion previa para especialidades"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro Rimac Salud - Plan Oro cubre 100% de: Consulta ambulatoria, Laboratorio, Resonancia magnetica. Exclusiones: No cubre cirugias esteticas ni tratamientos experimentales.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Oro",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Resonancia magnetica"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "No cubre cirugias esteticas ni tratamientos experimentales"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro Rimac Salud - Plan Plata cubre 80% de: Consulta ambulatoria, Laboratorio basico. Exclusiones: No cubre resonancia magnetica ni especialidades de alto costo.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Plata",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio basico"
+    ],
+    "cobertura_porcentaje": 80,
+    "exclusiones": "No cubre resonancia magnetica ni especialidades de alto costo"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro Pacifico Seguros - Plan Familiar cubre 90% de: Consulta ambulatoria, Pediatria, Emergencias. Exclusiones: Copago de S/ 30 en emergencias.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "Pacifico Seguros",
+    "plan": "Plan Familiar",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Pediatria",
+      "Emergencias"
+    ],
+    "cobertura_porcentaje": 90,
+    "exclusiones": "Copago de S/ 30 en emergencias"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro Mapfre Salud - Plan Basico cubre 70% de: Consulta ambulatoria. Exclusiones: No cubre examenes de laboratorio ni imagenes.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "Mapfre Salud",
+    "plan": "Plan Basico",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria"
+    ],
+    "cobertura_porcentaje": 70,
+    "exclusiones": "No cubre examenes de laboratorio ni imagenes"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro La Positiva Seguros - Plan Integral cubre 100% de: Consulta ambulatoria, Laboratorio, Imagenes, Hospitalizacion. Exclusiones: Sujeto a periodo de carencia de 90 dias para hospitalizacion.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "La Positiva Seguros",
+    "plan": "Plan Integral",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Imagenes",
+      "Hospitalizacion"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Sujeto a periodo de carencia de 90 dias para hospitalizacion"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro SIS (Seguro Integral de Salud) - Plan Subsidiado cubre 100% de: Consulta ambulatoria basica, Medicina General. Exclusiones: Solo aplica en especialidades y sedes afiliadas al convenio SIS.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "SIS (Seguro Integral de Salud)",
+    "plan": "Plan Subsidiado",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria basica",
+      "Medicina General"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Solo aplica en especialidades y sedes afiliadas al convenio SIS"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), el seguro EPS Sanitas - Plan Corporativo cubre 95% de: Consulta ambulatoria, Laboratorio, Especialidades. Exclusiones: Requiere autorizacion previa para especialidades.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "aseguradora": "EPS Sanitas",
+    "plan": "Plan Corporativo",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Especialidades"
+    ],
+    "cobertura_porcentaje": 95,
+    "exclusiones": "Requiere autorizacion previa para especialidades"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro Rimac Salud - Plan Oro cubre 100% de: Consulta ambulatoria, Laboratorio, Resonancia magnetica. Exclusiones: No cubre cirugias esteticas ni tratamientos experimentales.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Oro",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Resonancia magnetica"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "No cubre cirugias esteticas ni tratamientos experimentales"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro Rimac Salud - Plan Plata cubre 80% de: Consulta ambulatoria, Laboratorio basico. Exclusiones: No cubre resonancia magnetica ni especialidades de alto costo.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "Rimac Salud",
+    "plan": "Plan Plata",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio basico"
+    ],
+    "cobertura_porcentaje": 80,
+    "exclusiones": "No cubre resonancia magnetica ni especialidades de alto costo"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro Pacifico Seguros - Plan Familiar cubre 90% de: Consulta ambulatoria, Pediatria, Emergencias. Exclusiones: Copago de S/ 30 en emergencias.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "Pacifico Seguros",
+    "plan": "Plan Familiar",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Pediatria",
+      "Emergencias"
+    ],
+    "cobertura_porcentaje": 90,
+    "exclusiones": "Copago de S/ 30 en emergencias"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro Mapfre Salud - Plan Basico cubre 70% de: Consulta ambulatoria. Exclusiones: No cubre examenes de laboratorio ni imagenes.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "Mapfre Salud",
+    "plan": "Plan Basico",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria"
+    ],
+    "cobertura_porcentaje": 70,
+    "exclusiones": "No cubre examenes de laboratorio ni imagenes"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro La Positiva Seguros - Plan Integral cubre 100% de: Consulta ambulatoria, Laboratorio, Imagenes, Hospitalizacion. Exclusiones: Sujeto a periodo de carencia de 90 dias para hospitalizacion.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "La Positiva Seguros",
+    "plan": "Plan Integral",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Imagenes",
+      "Hospitalizacion"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Sujeto a periodo de carencia de 90 dias para hospitalizacion"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro SIS (Seguro Integral de Salud) - Plan Subsidiado cubre 100% de: Consulta ambulatoria basica, Medicina General. Exclusiones: Solo aplica en especialidades y sedes afiliadas al convenio SIS.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "SIS (Seguro Integral de Salud)",
+    "plan": "Plan Subsidiado",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria basica",
+      "Medicina General"
+    ],
+    "cobertura_porcentaje": 100,
+    "exclusiones": "Solo aplica en especialidades y sedes afiliadas al convenio SIS"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), el seguro EPS Sanitas - Plan Corporativo cubre 95% de: Consulta ambulatoria, Laboratorio, Especialidades. Exclusiones: Requiere autorizacion previa para especialidades.",
+    "tipo": "cobertura_seguro",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "aseguradora": "EPS Sanitas",
+    "plan": "Plan Corporativo",
+    "servicios_cubiertos": [
+      "Consulta ambulatoria",
+      "Laboratorio",
+      "Especialidades"
+    ],
+    "cobertura_porcentaje": 95,
+    "exclusiones": "Requiere autorizacion previa para especialidades"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Medicina General tiene 3 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Medicina General",
+    "cupos_disponibles": 3,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Pediatria tiene 5 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Pediatria",
+    "cupos_disponibles": 5,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Cardiologia tiene 8 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Cardiologia",
+    "cupos_disponibles": 8,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Ginecologia tiene 2 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Ginecologia",
+    "cupos_disponibles": 2,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Traumatologia tiene 10 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Traumatologia",
+    "cupos_disponibles": 10,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "En SaludPlus Lima Centro (Lima), la especialidad de Dermatologia tiene 0 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Lima Centro",
+    "ciudad": "Lima",
+    "especialidad": "Dermatologia",
+    "cupos_disponibles": 0,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Medicina General tiene 5 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Medicina General",
+    "cupos_disponibles": 5,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Pediatria tiene 8 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Pediatria",
+    "cupos_disponibles": 8,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Cardiologia tiene 2 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Cardiologia",
+    "cupos_disponibles": 2,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Ginecologia tiene 10 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Ginecologia",
+    "cupos_disponibles": 10,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Traumatologia tiene 0 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Traumatologia",
+    "cupos_disponibles": 0,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Arequipa (Arequipa), la especialidad de Dermatologia tiene 3 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Arequipa",
+    "ciudad": "Arequipa",
+    "especialidad": "Dermatologia",
+    "cupos_disponibles": 3,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Medicina General tiene 8 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Medicina General",
+    "cupos_disponibles": 8,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Pediatria tiene 2 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Pediatria",
+    "cupos_disponibles": 2,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Cardiologia tiene 10 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Cardiologia",
+    "cupos_disponibles": 10,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Ginecologia tiene 0 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Ginecologia",
+    "cupos_disponibles": 0,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Traumatologia tiene 3 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Traumatologia",
+    "cupos_disponibles": 3,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Cusco (Cusco), la especialidad de Dermatologia tiene 5 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Cusco",
+    "ciudad": "Cusco",
+    "especialidad": "Dermatologia",
+    "cupos_disponibles": 5,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Medicina General tiene 2 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Medicina General",
+    "cupos_disponibles": 2,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Pediatria tiene 10 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Pediatria",
+    "cupos_disponibles": 10,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Cardiologia tiene 0 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Cardiologia",
+    "cupos_disponibles": 0,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Ginecologia tiene 3 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Ginecologia",
+    "cupos_disponibles": 3,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Traumatologia tiene 5 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Traumatologia",
+    "cupos_disponibles": 5,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Trujillo (Trujillo), la especialidad de Dermatologia tiene 8 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Trujillo",
+    "ciudad": "Trujillo",
+    "especialidad": "Dermatologia",
+    "cupos_disponibles": 8,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Medicina General tiene 10 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Medicina General",
+    "cupos_disponibles": 10,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Pediatria tiene 0 cupos disponibles actualmente, con un tiempo de espera estimado de mismo dia.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Pediatria",
+    "cupos_disponibles": 0,
+    "tiempo_espera_estimado": "mismo dia"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Cardiologia tiene 3 cupos disponibles actualmente, con un tiempo de espera estimado de 1 a 2 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Cardiologia",
+    "cupos_disponibles": 3,
+    "tiempo_espera_estimado": "1 a 2 dias"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Ginecologia tiene 5 cupos disponibles actualmente, con un tiempo de espera estimado de 3 a 5 dias.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Ginecologia",
+    "cupos_disponibles": 5,
+    "tiempo_espera_estimado": "3 a 5 dias"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Traumatologia tiene 8 cupos disponibles actualmente, con un tiempo de espera estimado de 1 semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Traumatologia",
+    "cupos_disponibles": 8,
+    "tiempo_espera_estimado": "1 semana"
+  },
+  {
+    "texto": "En SaludPlus Piura (Piura), la especialidad de Dermatologia tiene 2 cupos disponibles actualmente, con un tiempo de espera estimado de sin citas disponibles esta semana.",
+    "tipo": "disponibilidad_especialidad",
+    "sede": "SaludPlus Piura",
+    "ciudad": "Piura",
+    "especialidad": "Dermatologia",
+    "cupos_disponibles": 2,
+    "tiempo_espera_estimado": "sin citas disponibles esta semana"
+  },
+  {
+    "texto": "Politica de citas - reprogramacion: El paciente puede reprogramar su cita hasta 24 horas antes de la hora agendada, sin costo adicional.",
+    "tipo": "politica_citas",
+    "sede": "Todas las sedes",
+    "ciudad": "Nacional",
+    "tipo_politica": "reprogramacion",
+    "descripcion": "El paciente puede reprogramar su cita hasta 24 horas antes de la hora agendada, sin costo adicional.",
+    "plazo_horas": 24
+  },
+  {
+    "texto": "Politica de citas - cancelacion: Las cancelaciones deben realizarse con al menos 12 horas de anticipacion para liberar el cupo a otro paciente.",
+    "tipo": "politica_citas",
+    "sede": "Todas las sedes",
+    "ciudad": "Nacional",
+    "tipo_politica": "cancelacion",
+    "descripcion": "Las cancelaciones deben realizarse con al menos 12 horas de anticipacion para liberar el cupo a otro paciente.",
+    "plazo_horas": 12
+  },
+  {
+    "texto": "Politica de citas - tolerancia tardanza: Se otorga una tolerancia de 15 minutos de tardanza; pasado ese tiempo la cita puede ser reasignada.",
+    "tipo": "politica_citas",
+    "sede": "Todas las sedes",
+    "ciudad": "Nacional",
+    "tipo_politica": "tolerancia_tardanza",
+    "descripcion": "Se otorga una tolerancia de 15 minutos de tardanza; pasado ese tiempo la cita puede ser reasignada.",
+    "plazo_horas": 0
+  },
+  {
+    "texto": "Politica de citas - primera cita: Para la primera cita en cualquier sede, el paciente debe presentar DNI y, si aplica, carnet del seguro.",
+    "tipo": "politica_citas",
+    "sede": "Todas las sedes",
+    "ciudad": "Nacional",
+    "tipo_politica": "primera_cita",
+    "descripcion": "Para la primera cita en cualquier sede, el paciente debe presentar DNI y, si aplica, carnet del seguro.",
+    "plazo_horas": 0
+  },
+  {
+    "texto": "Politica de citas - citas urgentes: Las citas por urgencia no programada deben derivarse directamente a personal humano, no se agendan por el asistente virtual.",
+    "tipo": "politica_citas",
+    "sede": "Todas las sedes",
+    "ciudad": "Nacional",
+    "tipo_politica": "citas_urgentes",
+    "descripcion": "Las citas por urgencia no programada deben derivarse directamente a personal humano, no se agendan por el asistente virtual.",
+    "plazo_horas": 0
+  }
+]

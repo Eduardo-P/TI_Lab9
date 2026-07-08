@@ -1,0 +1,37 @@
+flowchart TB
+    A[Paciente / Usuario]
+    B[Chat Web - Flowise Chatflow UI]
+
+    subgraph CHAT["Chatflow: Conversational Retrieval QA Chain"]
+        C[Buffer Memory - historial de la sesion]
+        D["Rephrase Prompt - reformula la pregunta con el historial"]
+        E["Retrieval QA Chain - recupera Top 5 fragmentos relevantes"]
+        F["Response Prompt - reglas de negocio: identificar sede, formatear horarios, clasificar seguros, agendar citas, derivar casos complejos"]
+        G["Chat Model: Ollama gemma2:9b - genera la respuesta final"]
+    end
+
+    H[(Memory Vector Store)]
+    I["Embeddings: Ollama nomic-embed-text"]
+
+    subgraph KB["Base de Conocimiento - saludplus_kb.json"]
+        J[Horarios Medicos 25 sedes]
+        K[Coberturas de Seguros]
+        L[Disponibilidad de Especialidades]
+        M[Politicas de Citas]
+    end
+
+    N[Text Splitter - separa por objeto JSON]
+    O["Personal Administrativo - recibe casos derivados de forma manual"]
+
+    A --> B --> C --> D --> E
+    E --> H
+    H --> I
+    N --> H
+    J --> N
+    K --> N
+    L --> N
+    M --> N
+
+    E --> F --> G --> B --> A
+
+    F -.->|"Si la respuesta indica derivacion, el asesor revisa la conversacion"| O

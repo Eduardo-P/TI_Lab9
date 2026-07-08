@@ -1,0 +1,360 @@
+[
+  {
+    "texto": "En el distrito de Miraflores (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Miraflores",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de San Isidro (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "San Isidro",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Surco (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Surco",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de La Molina (Lima), Andes Logistics realiza entregas los dias Lunes a Viernes, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "La Molina",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Viernes",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de San Borja (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "San Borja",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Barranco (Lima), Andes Logistics realiza entregas los dias Lunes a Viernes, en dos turnos: de 10:00 am a 02:00 pm y de 03:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Barranco",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Viernes",
+    "turno_manana_inicio": "10:00 am",
+    "turno_manana_fin": "02:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de Chorrillos (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Chorrillos",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de San Miguel (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "San Miguel",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Los Olivos (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Los Olivos",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de San Juan de Lurigancho (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 08:00 am a 01:00 pm y de 02:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "San Juan de Lurigancho",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Comas (Lima), Andes Logistics realiza entregas los dias Lunes a Viernes, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Comas",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Viernes",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de Ate (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Ate",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Villa El Salvador (Lima), Andes Logistics realiza entregas los dias Lunes a Viernes, en dos turnos: de 08:00 am a 12:00 pm y de 02:00 pm a 06:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Villa El Salvador",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Viernes",
+    "turno_manana_inicio": "08:00 am",
+    "turno_manana_fin": "12:00 pm",
+    "turno_tarde_inicio": "02:00 pm",
+    "turno_tarde_fin": "06:00 pm"
+  },
+  {
+    "texto": "En el distrito de Callao (Callao), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Callao",
+    "ciudad": "Callao",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "En el distrito de Pueblo Libre (Lima), Andes Logistics realiza entregas los dias Lunes a Sabado, en dos turnos: de 09:00 am a 01:00 pm y de 03:00 pm a 07:00 pm.",
+    "tipo": "horario_entrega",
+    "distrito": "Pueblo Libre",
+    "ciudad": "Lima",
+    "dias_atencion": "Lunes a Sabado",
+    "turno_manana_inicio": "09:00 am",
+    "turno_manana_fin": "01:00 pm",
+    "turno_tarde_inicio": "03:00 pm",
+    "turno_tarde_fin": "07:00 pm"
+  },
+  {
+    "texto": "El pedido AL-10001 se encuentra en estado 'En transito', con destino a Miraflores. Fecha estimada de entrega: 08/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10001",
+    "estado": "En transito",
+    "distrito_destino": "Miraflores",
+    "fecha_estimada": "08/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10002 se encuentra en estado 'Entregado', con destino a San Isidro. Fecha estimada de entrega: 05/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10002",
+    "estado": "Entregado",
+    "distrito_destino": "San Isidro",
+    "fecha_estimada": "05/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10003 se encuentra en estado 'En almacen', con destino a Surco. Fecha estimada de entrega: 09/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10003",
+    "estado": "En almacen",
+    "distrito_destino": "Surco",
+    "fecha_estimada": "09/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "El pedido AL-10004 se encuentra en estado 'Retrasado por incidencia logistica', con destino a La Molina. Fecha estimada de entrega: 10/07/2026. Transportista asignado: Shalom.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10004",
+    "estado": "Retrasado por incidencia logistica",
+    "distrito_destino": "La Molina",
+    "fecha_estimada": "10/07/2026",
+    "transportista": "Shalom"
+  },
+  {
+    "texto": "El pedido AL-10005 se encuentra en estado 'En transito', con destino a San Borja. Fecha estimada de entrega: 08/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10005",
+    "estado": "En transito",
+    "distrito_destino": "San Borja",
+    "fecha_estimada": "08/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "El pedido AL-10006 se encuentra en estado 'Entregado', con destino a Barranco. Fecha estimada de entrega: 04/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10006",
+    "estado": "Entregado",
+    "distrito_destino": "Barranco",
+    "fecha_estimada": "04/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10007 se encuentra en estado 'En almacen', con destino a Chorrillos. Fecha estimada de entrega: 09/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10007",
+    "estado": "En almacen",
+    "distrito_destino": "Chorrillos",
+    "fecha_estimada": "09/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "El pedido AL-10008 se encuentra en estado 'En transito', con destino a San Miguel. Fecha estimada de entrega: 08/07/2026. Transportista asignado: Shalom.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10008",
+    "estado": "En transito",
+    "distrito_destino": "San Miguel",
+    "fecha_estimada": "08/07/2026",
+    "transportista": "Shalom"
+  },
+  {
+    "texto": "El pedido AL-10009 se encuentra en estado 'Entregado', con destino a Los Olivos. Fecha estimada de entrega: 06/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10009",
+    "estado": "Entregado",
+    "distrito_destino": "Los Olivos",
+    "fecha_estimada": "06/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10010 se encuentra en estado 'Retrasado por incidencia logistica', con destino a San Juan de Lurigancho. Fecha estimada de entrega: 11/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10010",
+    "estado": "Retrasado por incidencia logistica",
+    "distrito_destino": "San Juan de Lurigancho",
+    "fecha_estimada": "11/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "El pedido AL-10011 se encuentra en estado 'En transito', con destino a Comas. Fecha estimada de entrega: 08/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10011",
+    "estado": "En transito",
+    "distrito_destino": "Comas",
+    "fecha_estimada": "08/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10012 se encuentra en estado 'En almacen', con destino a Ate. Fecha estimada de entrega: 09/07/2026. Transportista asignado: Shalom.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10012",
+    "estado": "En almacen",
+    "distrito_destino": "Ate",
+    "fecha_estimada": "09/07/2026",
+    "transportista": "Shalom"
+  },
+  {
+    "texto": "El pedido AL-10013 se encuentra en estado 'Entregado', con destino a Villa El Salvador. Fecha estimada de entrega: 05/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10013",
+    "estado": "Entregado",
+    "distrito_destino": "Villa El Salvador",
+    "fecha_estimada": "05/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "El pedido AL-10014 se encuentra en estado 'En transito', con destino a Callao. Fecha estimada de entrega: 08/07/2026. Transportista asignado: Olva Courier.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10014",
+    "estado": "En transito",
+    "distrito_destino": "Callao",
+    "fecha_estimada": "08/07/2026",
+    "transportista": "Olva Courier"
+  },
+  {
+    "texto": "El pedido AL-10015 se encuentra en estado 'En almacen', con destino a Pueblo Libre. Fecha estimada de entrega: 09/07/2026. Transportista asignado: Flota propia.",
+    "tipo": "pedido",
+    "numero_pedido": "AL-10015",
+    "estado": "En almacen",
+    "distrito_destino": "Pueblo Libre",
+    "fecha_estimada": "09/07/2026",
+    "transportista": "Flota propia"
+  },
+  {
+    "texto": "Politica de devolucion por 'Producto dañado o defectuoso' (plazo de 7 dias calendario desde la entrega): 1. Ingresa a la seccion 'Mis pedidos' y selecciona el producto danado. 2. Adjunta 2 fotos del producto y del empaque. 3. Un asesor validara la solicitud en un plazo de 24 horas. 4. Si es aprobada, se coordina la recoleccion sin costo y el reembolso o cambio en 5 dias utiles.",
+    "tipo": "politica_devolucion",
+    "motivo": "Producto dañado o defectuoso",
+    "plazo_dias": 7,
+    "pasos": [
+      "Ingresa a la seccion 'Mis pedidos' y selecciona el producto danado",
+      "Adjunta 2 fotos del producto y del empaque",
+      "Un asesor validara la solicitud en un plazo de 24 horas",
+      "Si es aprobada, se coordina la recoleccion sin costo y el reembolso o cambio en 5 dias utiles"
+    ]
+  },
+  {
+    "texto": "Politica de devolucion por 'Talla o color incorrecto' (plazo de 10 dias calendario desde la entrega): 1. Verifica que la prenda no haya sido usada y conserve las etiquetas originales. 2. Solicita el cambio desde 'Mis pedidos' indicando la talla o color correcto. 3. Coordina la recoleccion del producto original. 4. El producto de cambio se despacha en un plazo de 3 a 5 dias utiles tras recibir el original.",
+    "tipo": "politica_devolucion",
+    "motivo": "Talla o color incorrecto",
+    "plazo_dias": 10,
+    "pasos": [
+      "Verifica que la prenda no haya sido usada y conserve las etiquetas originales",
+      "Solicita el cambio desde 'Mis pedidos' indicando la talla o color correcto",
+      "Coordina la recoleccion del producto original",
+      "El producto de cambio se despacha en un plazo de 3 a 5 dias utiles tras recibir el original"
+    ]
+  },
+  {
+    "texto": "Politica de devolucion por 'Producto no solicitado (error de despacho)' (plazo de 7 dias calendario desde la entrega): 1. Reporta el caso desde 'Mis pedidos' o con un asesor indicando el numero de pedido. 2. Se coordina la recoleccion sin costo en un plazo de 24 a 48 horas. 3. Se reenvia el producto correcto de forma prioritaria una vez confirmada la recoleccion.",
+    "tipo": "politica_devolucion",
+    "motivo": "Producto no solicitado (error de despacho)",
+    "plazo_dias": 7,
+    "pasos": [
+      "Reporta el caso desde 'Mis pedidos' o con un asesor indicando el numero de pedido",
+      "Se coordina la recoleccion sin costo en un plazo de 24 a 48 horas",
+      "Se reenvia el producto correcto de forma prioritaria una vez confirmada la recoleccion"
+    ]
+  },
+  {
+    "texto": "Politica de devolucion por 'Arrepentimiento de compra' (plazo de 7 dias calendario desde la entrega): 1. El producto debe estar sin uso y en su empaque original. 2. Solicita la devolucion desde 'Mis pedidos' dentro de los 7 dias calendario desde la entrega. 3. El costo de recoleccion corre por cuenta del cliente, salvo promociones vigentes. 4. El reembolso se procesa en un plazo de 10 dias utiles tras recibir el producto.",
+    "tipo": "politica_devolucion",
+    "motivo": "Arrepentimiento de compra",
+    "plazo_dias": 7,
+    "pasos": [
+      "El producto debe estar sin uso y en su empaque original",
+      "Solicita la devolucion desde 'Mis pedidos' dentro de los 7 dias calendario desde la entrega",
+      "El costo de recoleccion corre por cuenta del cliente, salvo promociones vigentes",
+      "El reembolso se procesa en un plazo de 10 dias utiles tras recibir el producto"
+    ]
+  },
+  {
+    "texto": "Politica de devolucion por 'Pedido marcado como entregado pero no recibido' (plazo de 0 dias calendario desde la entrega): 1. Este caso se deriva de inmediato a un asesor humano para verificar con el transportista. 2. No se debe estimar ni prometer una solucion automatica. 3. El asesor abre una investigacion con la empresa de transporte en un plazo de 48 horas.",
+    "tipo": "politica_devolucion",
+    "motivo": "Pedido marcado como entregado pero no recibido",
+    "plazo_dias": 0,
+    "pasos": [
+      "Este caso se deriva de inmediato a un asesor humano para verificar con el transportista",
+      "No se debe estimar ni prometer una solucion automatica",
+      "El asesor abre una investigacion con la empresa de transporte en un plazo de 48 horas"
+    ]
+  }
+]

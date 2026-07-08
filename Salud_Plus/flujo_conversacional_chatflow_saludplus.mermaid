@@ -1,0 +1,23 @@
+flowchart TD
+    Start([Inicio de conversacion]) --> Saludo[Saludo y presentacion del agente]
+    Saludo --> TieneSede{El paciente ya indico su sede o ciudad?}
+    TieneSede -->|No, y la consulta la requiere| PideSede[Preguntar: en que ciudad o sede te gustaria atenderte?]
+    PideSede --> Intent
+    TieneSede -->|Si, o no es necesaria| Intent{Clasificar intencion segun el mensaje}
+
+    Intent -->|Horarios medicos| Horarios[Buscar en Base de Conocimiento y responder formato de horario]
+    Intent -->|Coberturas de seguros| Seguros[Buscar cobertura; si no indico aseguradora, preguntar primero]
+    Intent -->|Disponibilidad de especialidad| Especialidad[Consultar especialidades disponibles en la sede]
+    Intent -->|Programacion de citas| Citas[Solicitar DNI y datos, registrar intencion de cita en la conversacion]
+    Intent -->|Reclamo, urgencia, facturacion o pide hablar con persona| Derivar
+
+    Horarios --> Confirmar{La informacion resolvio la duda del paciente?}
+    Seguros --> Confirmar
+    Especialidad --> Confirmar
+    Citas --> Confirmar
+
+    Confirmar -->|Si| Fin([Fin - Cierre satisfactorio])
+    Confirmar -->|No o la Base de Conocimiento no tiene el dato| Derivar[Informar que se transferira el caso a un asesor humano]
+
+    Derivar --> Registro[El asesor revisa la conversacion registrada y da seguimiento manual]
+    Registro --> FinDerivado([Fin - Atencion por personal humano])

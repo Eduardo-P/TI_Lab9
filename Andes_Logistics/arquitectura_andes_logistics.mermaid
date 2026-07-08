@@ -1,0 +1,35 @@
+flowchart TB
+    A[Cliente]
+    B[Chat Web / WhatsApp / Correo]
+
+    subgraph CHAT["Chatflow: Conversational Retrieval QA Chain"]
+        C[Buffer Memory - historial de la sesion]
+        D["Rephrase Prompt - reformula la pregunta con el historial (numero de pedido, distrito, motivo)"]
+        E["Retrieval QA Chain - recupera Top 4 fragmentos relevantes"]
+        F["Response Prompt - reglas de negocio: identificar numero de pedido o distrito, formatear estado de pedido, listar pasos de devolucion, derivar casos sin dato exacto"]
+        G["Chat Model: Ollama gemma2:9b - genera la respuesta final"]
+    end
+
+    H[(Memory Vector Store)]
+    I["Embeddings: Ollama nomic-embed-text"]
+
+    subgraph KB["Base de Conocimiento - andes_logistics_kb.json"]
+        J[Horarios de entrega por distrito]
+        K[Seguimiento de pedidos - numero, estado, fecha estimada]
+        L[Politicas de devolucion por motivo]
+    end
+
+    N[Text Splitter - separa por objeto JSON]
+    O["Personal de Atencion al Cliente - recibe casos derivados (reclamos, precios de envio express, cambios de direccion, tienda fisica)"]
+
+    A --> B --> C --> D --> E
+    E --> H
+    H --> I
+    N --> H
+    J --> N
+    K --> N
+    L --> N
+
+    E --> F --> G --> B --> A
+
+    F -.->|"Si la respuesta indica derivacion, el asesor revisa la conversacion"| O
